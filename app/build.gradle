@@ -1,0 +1,14 @@
+plugins {
+    id 'com.android.application' version '8.7.3'
+}
+android {
+    namespace 'com.rushi.assistant'
+    compileSdk 35
+    defaultConfig {
+        applicationId "com.rushi.assistant"
+        minSdk 26
+        targetSdk 35
+        versionCode 1
+        versionName "0.1"
+    }
+}
